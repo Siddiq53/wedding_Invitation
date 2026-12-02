@@ -1,0 +1,1117 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f1cbd5">
+  <meta name="description" content="The wedding invitation of Noor-E-Ain and Mujibur Rahman, 13 December 2026.">
+  <title>Noor-E-Ain &amp; Mujibur Rahman — Wedding Invitation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700&family=Noto+Sans+Telugu:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;1,400;1,500&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      color-scheme: light;
+      --paper: #fff8f5;
+      --blush: #f1d2db;
+      --rose: #c7657d;
+      --rose-deep: #80354c;
+      --ink: #38252d;
+      --muted: #6d555d;
+      --line: rgba(128, 53, 76, .3);
+      --serif: "Playfair Display", "Cormorant Garamond", "Instrument Serif", Georgia, serif;
+      --sans: "Manrope", sans-serif;
+      --telugu: "Noto Sans Telugu", sans-serif;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      overflow-x: hidden;
+      background:
+        radial-gradient(ellipse at 88% 8%, rgba(198,95,121,.2), transparent 34rem),
+        radial-gradient(ellipse at 12% 39%, rgba(255,251,247,.88), transparent 37rem),
+        radial-gradient(ellipse at 84% 74%, rgba(218,128,150,.22), transparent 36rem),
+        linear-gradient(180deg, #f1cbd5 0%, #fff6f2 22%, #f5dce2 44%, #fff5f0 68%, #edc8d3 100%);
+      color: var(--ink);
+      font-family: var(--sans);
+      font-size: 15px;
+      line-height: 1.75;
+    }
+    body::before {
+      position: fixed;
+      z-index: 20;
+      inset: 0;
+      pointer-events: none;
+      content: "";
+      opacity: .48;
+      background: radial-gradient(260px circle at var(--glow-x, -500px) var(--glow-y, -500px), rgba(255,255,255,.72), transparent 72%);
+    }
+    button, a { font: inherit; }
+    button:focus-visible, a:focus-visible {
+      outline: 3px solid #a34f66;
+      outline-offset: 4px;
+    }
+    button { color: inherit; }
+    [hidden] { display: none !important; }
+    .telugu { font-family: var(--telugu); }
+    .arabic {
+      font-family: "Amiri", serif;
+      font-size: clamp(1.7rem, 4vw, 2.45rem);
+      line-height: 1.8;
+      direction: rtl;
+    }
+    .eyebrow {
+      margin: 0;
+      color: var(--rose-deep);
+      font-size: .68rem;
+      font-weight: 700;
+      letter-spacing: .24em;
+      text-transform: uppercase;
+    }
+    .section { position: relative; padding: 88px 22px; }
+    .inner { width: min(100%, 940px); margin-inline: auto; }
+    .center { text-align: center; }
+    .hairline { width: min(100%, 430px); height: 1px; margin: 24px auto; background: linear-gradient(90deg, transparent, var(--line), transparent); }
+    .music-status {
+      position: fixed;
+      z-index: 6;
+      top: 68px;
+      right: 18px;
+      max-width: min(300px, calc(100vw - 36px));
+      padding: 10px 14px;
+      border: 1px solid rgba(128,53,76,.18);
+      border-radius: 14px;
+      background: #fff8f5;
+      color: #713146;
+      font-size: .72rem;
+      line-height: 1.5;
+      box-shadow: 0 8px 24px rgba(67,31,45,.12);
+    }
+
+    .ambient { position: fixed; z-index: 0; inset: 0; overflow: hidden; pointer-events: none; }
+    .floating-hearts { position: absolute; inset: 0; overflow: hidden; }
+    .background-heart {
+      position: absolute;
+      bottom: -12vh;
+      color: var(--heart-color, #b85b75);
+      font-size: var(--heart-size, 22px);
+      line-height: 1;
+      opacity: 0;
+      text-shadow: 0 8px 22px rgba(128, 53, 76, .16);
+      animation: heart-drift var(--heart-duration, 18s) linear infinite;
+      animation-delay: var(--heart-delay, 0s);
+    }
+    @keyframes heart-drift {
+      0% { opacity: 0; transform: translate3d(0, 0, 0) rotate(-12deg) scale(.8); }
+      12%, 82% { opacity: var(--heart-opacity, .34); }
+      100% { opacity: 0; transform: translate3d(var(--heart-drift, 24px), -118vh, 0) rotate(18deg) scale(1.14); }
+    }
+    .blob {
+      position: absolute;
+      width: 42vw;
+      height: 42vw;
+      min-width: 260px;
+      min-height: 260px;
+      border-radius: 50%;
+      filter: blur(72px);
+      opacity: .46;
+      animation: drift 24s ease-in-out infinite alternate;
+    }
+    .blob-one { top: -12%; left: -12%; background: #e7a9b8; }
+    .blob-two { top: 35%; right: -17%; background: #edbdc8; animation-delay: -9s; animation-duration: 29s; }
+    .blob-three { bottom: -24%; left: 18%; background: #e3a9ba; animation-delay: -16s; animation-duration: 33s; }
+    @keyframes drift { to { transform: translate(8vw, 6vh) scale(1.16); } }
+
+    .cover {
+      position: fixed;
+      z-index: 50;
+      inset: 0;
+      display: grid;
+      place-items: center;
+      padding: 24px;
+      overflow: hidden;
+      background: radial-gradient(ellipse at 50% 35%, #fff 0%, #fff8f9 52%, #f8e1e6 100%);
+      transition: opacity 850ms ease, visibility 850ms ease;
+    }
+    .cover.is-gone { visibility: hidden; opacity: 0; pointer-events: none; }
+    .cover-content { width: min(100%, 420px); text-align: center; }
+    .cover-kicker { margin: 0 0 28px; color: var(--rose-deep); font-size: .7rem; letter-spacing: .24em; text-transform: uppercase; }
+    .envelope {
+      position: relative;
+      width: min(76vw, 330px);
+      aspect-ratio: 1.42;
+      margin: 0 auto 31px;
+      filter: drop-shadow(0 22px 30px rgba(116, 68, 78, .15));
+      perspective: 900px;
+    }
+    .envelope-back, .envelope-front {
+      position: absolute;
+      inset: 0;
+      border-radius: 5px;
+    }
+    .envelope-back { background: #fff; }
+    .letter {
+      position: absolute;
+      z-index: 1;
+      right: 9%;
+      bottom: 8%;
+      left: 9%;
+      display: grid;
+      align-content: center;
+      height: 82%;
+      gap: 5px;
+      padding: 10px;
+      background: #fffdfd;
+      box-shadow: 0 2px 12px rgba(110, 67, 76, .12);
+      transition: transform 1.15s cubic-bezier(.2,.8,.2,1) .75s, opacity .55s ease 2.05s;
+      text-align: center;
+    }
+    .letter span { color: var(--rose-deep); font-family: var(--serif); font-size: clamp(1.5rem, 6vw, 2.25rem); line-height: 1.05; }
+    .letter strong { color: #59414a; font-family: var(--sans); font-size: .62rem; line-height: 1.4; }
+    .letter small { color: var(--rose-deep); font-size: .56rem; font-weight: 700; letter-spacing: .12em; }
+    .envelope-front {
+      z-index: 3;
+      background: linear-gradient(145deg, #fff, #f8ebed);
+      clip-path: polygon(0 0, 50% 54%, 100% 0, 100% 100%, 0 100%);
+    }
+    .flap {
+      position: absolute;
+      z-index: 4;
+      inset: 0 0 auto;
+      height: 60%;
+      transform-origin: 50% 0;
+      transform: rotateX(0);
+      background: #eab9c4;
+      clip-path: polygon(0 0, 100% 0, 50% 100%);
+      transition: transform 1s cubic-bezier(.2,.7,.25,1), z-index 0s 500ms;
+      backface-visibility: hidden;
+    }
+    .seal {
+      position: absolute;
+      z-index: 5;
+      top: 43%;
+      left: 50%;
+      display: grid;
+      width: 57px;
+      height: 57px;
+      place-items: center;
+      transform: translate(-50%, -50%);
+      border: 1px solid rgba(255,255,255,.85);
+      border-radius: 50%;
+      background: var(--rose);
+      color: #fff;
+      font-family: var(--serif);
+      font-size: 1rem;
+      box-shadow: 0 4px 13px rgba(119, 57, 74, .22);
+      transition: opacity .3s ease;
+    }
+    .cover.is-opening .flap { z-index: 0; transform: rotateX(180deg); }
+    .cover.is-opening .seal { opacity: 0; }
+    .cover.is-opening .letter { transform: translateY(-112%); opacity: 0; }
+    .open-button, .pill-button {
+      display: inline-flex;
+      min-height: 50px;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      padding: 12px 24px;
+      border: 0;
+      border-radius: 999px;
+      background: var(--rose-deep);
+      color: white;
+      cursor: pointer;
+      text-decoration: none;
+      font-size: .8rem;
+      font-weight: 700;
+      letter-spacing: .03em;
+      transition: transform .25s ease, box-shadow .25s ease, background .25s ease;
+      box-shadow: 0 8px 20px rgba(156, 76, 97, .2);
+    }
+    .open-button:hover, .pill-button:hover { transform: translateY(-2px); background: #884054; box-shadow: 0 12px 24px rgba(156, 76, 97, .26); }
+    .open-button:disabled { cursor: wait; opacity: .75; }
+    .cover-note { margin: 14px 0 0; color: var(--muted); font-size: .72rem; }
+
+    .top-controls {
+      position: absolute;
+      z-index: 4;
+      top: 18px;
+      right: 18px;
+      display: flex;
+      gap: 8px;
+    }
+    .control {
+      min-height: 40px;
+      padding: 8px 13px;
+      border: 1px solid rgba(156,76,97,.2);
+      border-radius: 999px;
+      background: rgba(255,255,255,.7);
+      color: var(--rose-deep);
+      cursor: pointer;
+      font-size: .7rem;
+      font-weight: 700;
+      backdrop-filter: blur(10px);
+      transition: background .2s ease, transform .2s ease;
+    }
+    .control:hover { transform: translateY(-1px); background: #fff; }
+
+    main { position: relative; z-index: 2; }
+    .hero {
+      position: relative;
+      display: grid;
+      min-height: 780px;
+      min-height: min(920px, 100svh);
+      align-content: center;
+      justify-items: center;
+      padding: 105px 20px 82px;
+      background: linear-gradient(135deg, #f3d9e0 0%, #fff7f1 47%, #ebc5d1 100%);
+      text-align: center;
+    }
+    .hero::before {
+      position: absolute;
+      inset: 34px 30px;
+      border: 1px solid rgba(128, 53, 76, .27);
+      border-radius: 2px;
+      content: "";
+      pointer-events: none;
+    }
+    .hero::after {
+      position: absolute;
+      top: 24px;
+      left: 50%;
+      padding: 0 12px;
+      transform: translateX(-50%);
+      background: #fff7f8;
+      color: #c97d8d;
+      content: "♡";
+      font-size: 1.2rem;
+      line-height: 1;
+    }
+    .hero-inner { width: min(100%, 920px); }
+    .bismillah { margin: 0 0 2px; color: #86515f; font-size: clamp(1.55rem, 4vw, 2rem); }
+    .translation { margin: 0 auto; color: var(--muted); font-size: .75rem; letter-spacing: .035em; }
+    .telugu-blessing { margin: 18px 0 5px; color: var(--rose-deep); font-size: 1.18rem; }
+    .moon-wrap { position: relative; width: 88px; height: 88px; margin: 16px auto 16px; animation: bob 5s ease-in-out infinite; }
+    .moon-wrap svg { width: 100%; height: 100%; overflow: visible; }
+    .moon-star { transform-origin: center; animation: twinkle 2.5s ease-in-out infinite; }
+    @keyframes bob { 50% { transform: translateY(-9px); } }
+    @keyframes twinkle { 50% { opacity: .32; transform: scale(.74); } }
+    .hero-title-wrap {
+      position: relative;
+      width: 100%;
+      margin: 0 auto;
+      padding: clamp(82px, 8vw, 100px) 12px;
+    }
+    .name-heart-frame {
+      position: absolute;
+      z-index: 0;
+      top: -35px;
+      left: -12%;
+      width: 124%;
+      height: calc(100% + 70px);
+      overflow: visible;
+      pointer-events: none;
+    }
+    .name-heart-frame path {
+      fill: rgba(255, 248, 249, .08);
+      stroke: rgba(128, 53, 76, .42);
+      stroke-width: 2.4;
+      stroke-dasharray: 1000;
+      stroke-dashoffset: 1000;
+      vector-effect: non-scaling-stroke;
+    }
+    .cover.is-gone ~ main .name-heart-frame path { animation: trace-heart 2.6s cubic-bezier(.45,0,.2,1) .18s forwards; }
+    @keyframes trace-heart { to { stroke-dashoffset: 0; } }
+    .hero-title {
+      position: relative;
+      z-index: 1;
+      margin: 0;
+      background: linear-gradient(110deg, #844153 15%, #dc8798 42%, #9a4a60 63%, #e29aaa 81%, #844153);
+      background-size: 220% auto;
+      background-clip: text;
+      color: transparent;
+      font-family: var(--serif);
+      font-size: clamp(2.6rem, 8vw, 4.8rem);
+      font-weight: 400;
+      letter-spacing: -.025em;
+      line-height: .96;
+      animation: shimmer 9s linear infinite;
+    }
+    .hero-title .name-line { display: block; }
+    .cover.is-gone ~ main .hero-title .name-line { animation: name-enter 1s cubic-bezier(.2,.8,.2,1) both; }
+    .cover.is-gone ~ main .hero-title .name-line:last-child { animation-delay: .24s; }
+    @keyframes name-enter {
+      from { opacity: 0; transform: translateY(24px); filter: blur(5px); }
+      to { opacity: 1; transform: translateY(0); filter: blur(0); }
+    }
+    .hero-title .amp { display: block; margin: 8px 0; font-size: .48em; font-style: italic; line-height: 1; }
+    .cover.is-gone ~ main .hero-title .amp { animation: amp-enter .8s ease-out .16s both; }
+    @keyframes amp-enter {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .name-heart {
+      position: absolute;
+      z-index: 0;
+      color: #a64e66;
+      line-height: 1;
+      opacity: .31;
+      pointer-events: none;
+      animation: name-heart-float 5.5s ease-in-out infinite;
+    }
+    .name-heart-one { top: 0; right: 7%; font-size: clamp(1.2rem, 3vw, 2rem); }
+    .name-heart-two { top: 37%; right: 23%; font-size: clamp(1.7rem, 4vw, 2.7rem); animation-delay: -1.7s; }
+    .name-heart-three { bottom: 1%; left: 19%; font-size: clamp(1rem, 2.6vw, 1.7rem); animation-delay: -3.1s; }
+    @keyframes name-heart-float {
+      50% { opacity: .52; transform: translateY(-7px) rotate(7deg) scale(1.08); }
+    }
+    @keyframes shimmer { to { background-position: 220% center; } }
+    .nikah-date { margin: 42px 0 0; color: var(--rose-deep); font-size: .76rem; font-weight: 700; letter-spacing: .2em; text-transform: uppercase; }
+    .hero-caption { margin: 10px 0 0; color: var(--muted); font-size: .74rem; }
+    .scroll-cue { position: absolute; bottom: 28px; color: #a57480; font-size: .62rem; letter-spacing: .19em; text-transform: uppercase; }
+    .scroll-cue::after { display: block; width: 1px; height: 31px; margin: 7px auto 0; background: var(--line); content: ""; }
+
+    .ribbon {
+      position: relative;
+      overflow: hidden;
+      padding: 13px 0;
+      transform: rotate(-1.3deg) scale(1.03);
+      background: linear-gradient(90deg, #dca2b2, #edc7d0 48%, #d89eaf);
+      color: #542739;
+    }
+    .ribbon-track { display: flex; width: max-content; animation: marquee 35s linear infinite; }
+    .ribbon-line { flex: 0 0 auto; padding-right: 28px; font-family: var(--serif); font-size: 1.3rem; letter-spacing: .05em; }
+    .ribbon-dot { padding: 0 18px; color: #a04e63; }
+    @keyframes marquee { to { transform: translateX(-50%); } }
+
+    .verse { width: min(100%, 800px); margin-inline: auto; text-align: center; }
+    .verse-section .verse {
+      display: grid;
+      grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr);
+      align-items: center;
+      column-gap: clamp(28px, 6vw, 72px);
+      text-align: left;
+    }
+    .verse-section .verse > .eyebrow { grid-column: 1; grid-row: 1; }
+    .verse-section .verse > .arabic { grid-column: 2; grid-row: 1 / span 3; margin: 0; color: #754552; text-align: right; }
+    .verse-section .verse > .verse-reference { grid-column: 1; grid-row: 2; }
+    .verse-section .verse > .verse-translation { grid-column: 1; grid-row: 3; margin: 12px 0 0; }
+    .verse-reference { margin: 0; color: var(--rose-deep); font-size: .7rem; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; }
+    .verse-translation { max-width: 600px; margin: 14px auto 0; color: var(--muted); font-size: .83rem; }
+    .verse-section {
+      border-block: 1px solid rgba(128,53,76,.15);
+      background: linear-gradient(118deg, #f7e5e7, #fff8f1 52%, #edcbd5);
+    }
+    .verse-section-alt {
+      background: linear-gradient(128deg, #eac5d1, #f8e8e8 52%, #f6e1d8);
+    }
+
+    .countdown-section {
+      padding-top: 54px;
+      padding-bottom: 62px;
+      border-block: 1px solid rgba(128,53,76,.2);
+      background: linear-gradient(145deg, #e8bdca, #fff0e8 52%, #dca7b8);
+    }
+    .countdown-title { margin: 0; font-family: var(--serif); font-size: clamp(2.2rem, 5vw, 3.2rem); font-style: italic; font-weight: 400; }
+    .countdown { display: grid; width: min(100%, 620px); grid-template-columns: repeat(4, 1fr); margin: 29px auto 0; }
+    .count-item { padding: 3px 8px 0; border-right: 1px solid var(--line); }
+    .count-item:last-child { border: 0; }
+    .count-number { display: block; color: #722e45; font-family: var(--sans); font-size: clamp(2.2rem, 7vw, 3.8rem); font-weight: 500; letter-spacing: -.08em; line-height: 1.05; font-variant-numeric: tabular-nums; }
+    .count-label { display: block; margin-top: 8px; color: var(--muted); font-size: .62rem; letter-spacing: .13em; text-transform: uppercase; }
+
+    .host-block { max-width: 780px; margin: 0 auto; text-align: center; }
+    .host-name { margin: 14px 0 3px; color: var(--rose-deep); font-family: var(--serif); font-size: 2rem; font-style: italic; }
+    .host-address { max-width: 650px; margin: 0 auto; color: var(--muted); font-size: .82rem; }
+    .invite-copy { max-width: 680px; margin: 34px auto 0; font-family: var(--serif); font-size: clamp(1.5rem, 3vw, 2.15rem); font-style: italic; line-height: 1.3; }
+    .couple-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 38px; width: min(100%, 780px); margin: 42px auto 0; }
+    .person { position: relative; padding: 14px 12px; }
+    .person + .person::before { position: absolute; top: 5px; bottom: 5px; left: -19px; width: 1px; background: var(--line); content: ""; }
+    .person-role { margin: 0 0 7px; color: var(--rose-deep); font-size: .66rem; font-weight: 700; letter-spacing: .2em; text-transform: uppercase; }
+    .person-name { margin: 0 0 11px; color: #663247; font-family: var(--serif); font-size: clamp(2rem, 5vw, 3rem); font-style: italic; font-weight: 400; line-height: 1.05; }
+    .person-details { margin: 0; color: var(--muted); font-size: .76rem; line-height: 1.9; }
+    .family-section { background: linear-gradient(118deg, #fff8ee 0%, #f5e2d9 52%, #f0d7df 100%); }
+    .family-section .inner { display: grid; grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr); align-items: center; gap: 36px 48px; }
+    .family-section .host-block { padding-right: 36px; border-right: 1px solid rgba(128,53,76,.26); text-align: left; }
+    .family-section .host-address { margin-inline: 0; }
+    .family-section .invite-copy { margin: 30px 0 0; }
+    .family-section .couple-grid { width: 100%; margin: 0; gap: 26px; }
+    .family-section .person { padding-inline: 8px; }
+    .family-section .vine { grid-column: 1 / -1; }
+
+    .vine { display: block; width: min(100%, 300px); height: 52px; margin: 24px auto; overflow: visible; }
+    .vine path {
+      fill: none;
+      stroke: #ce8797;
+      stroke-width: 1.1;
+      stroke-linecap: round;
+      stroke-dasharray: 500;
+      stroke-dashoffset: 500;
+      transition: stroke-dashoffset 1.8s ease;
+    }
+    .vine.is-drawn path { stroke-dashoffset: 0; }
+
+    .events {
+      padding-top: 78px;
+      padding-bottom: 88px;
+      border-block: 1px solid rgba(128,53,76,.17);
+      background: linear-gradient(155deg, #f4dfe2, #fff8ec 46%, #e8c2ce);
+    }
+    .section-title { margin: 8px 0 0; font-family: var(--serif); font-size: clamp(2.5rem, 6vw, 4rem); font-style: italic; font-weight: 400; letter-spacing: -.025em; line-height: 1.1; }
+    .events-intro { margin: 11px 0 28px; color: var(--muted); font-size: .78rem; }
+    .event-list { border-top: 1px solid var(--line); }
+    .event-row {
+      display: grid;
+      grid-template-columns: 74px minmax(0, 1.12fr) minmax(0, 1fr) auto;
+      align-items: center;
+      gap: 20px;
+      padding: 25px 6px;
+      border-bottom: 1px solid var(--line);
+      opacity: 0;
+      transform: translateY(16px);
+      transition: opacity .7s ease, transform .7s cubic-bezier(.2,.7,.2,1), background .28s ease;
+    }
+    .event-row:hover { transform: translateX(7px); background: rgba(255,255,255,.32); }
+    .event-index { color: #bc7b89; font-family: var(--serif); font-size: 1.85rem; font-variant-numeric: tabular-nums; }
+    .event-name { margin: 0; color: var(--rose-deep); font-family: var(--sans); font-size: .9rem; font-weight: 700; letter-spacing: .14em; line-height: 1.35; text-transform: uppercase; }
+    .event-timing { display: grid; grid-template-columns: 1fr; justify-items: start; gap: 4px; margin-top: 9px; }
+    .event-date, .event-time { display: inline-flex; align-items: center; gap: 7px; margin: 0; color: #67434d; font-size: .79rem; font-weight: 700; line-height: 1.5; font-variant-numeric: tabular-nums; }
+    .event-time { color: #91445a; font-size: .87rem; }
+    .event-date::before, .event-time::before { color: #c56e82; font-size: .9rem; }
+    .event-date::before { content: "▦"; }
+    .event-time::before { content: "◷"; }
+    .event-location { margin: 0; font-size: .75rem; line-height: 1.65; }
+    .event-actions { display: flex; flex-direction: column; align-items: stretch; gap: 8px; }
+    .map-link {
+      display: inline-flex;
+      min-height: 38px;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      padding: 8px 13px;
+      border: 1px solid rgba(156,76,97,.15);
+      border-radius: 999px;
+      background: #fff;
+      color: var(--rose-deep);
+      text-decoration: none;
+      white-space: nowrap;
+      font-size: .68rem;
+      font-weight: 700;
+      box-shadow: 0 4px 14px rgba(100, 54, 68, .06);
+    }
+    .pin { display: inline-block; width: 16px; height: 18px; color: #ce627c; animation: pin-pulse 1.8s ease-out infinite; }
+    .pin path { fill: currentColor; }
+    .pin circle { fill: white; }
+    @keyframes pin-pulse { 50% { transform: scale(1.3); text-shadow: 0 0 8px rgba(206,98,124,.6); } }
+    .calendar-link { color: var(--rose-deep); text-align: center; font-size: .65rem; font-weight: 700; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+    .event-row::before { position: absolute; z-index: 0; top: 50%; left: -1px; transform: translateY(-50%); color: rgba(190, 105, 126, .18); content: "♡"; font-size: 1.15rem; pointer-events: none; }
+    .event-row { position: relative; }
+    .event-row.is-visible { opacity: 1; transform: none; }
+    .event-row.is-visible:hover { transform: translateX(7px); }
+    .event-row:nth-child(2).is-visible { transition-delay: .12s; }
+    .event-row:nth-child(3).is-visible { transition-delay: .24s; }
+    .event-row > * { position: relative; }
+    .person { border-top: 1px solid rgba(128,53,76,.32); border-bottom: 1px solid rgba(128,53,76,.32); }
+    .person::after {
+      position: absolute;
+      right: 12px;
+      bottom: -11px;
+      left: 12px;
+      height: 19px;
+      background: #fbedef;
+      color: #c97d8d;
+      content: "♡";
+      font-size: .95rem;
+      line-height: 19px;
+    }
+
+    .closing { padding-top: 88px; padding-bottom: 56px; background: linear-gradient(135deg, #713146 0%, #8a3c55 48%, #a9546b 100%); color: #fff8f5; text-align: center; }
+    .closing .eyebrow { color: #f5cad3; }
+    .closing-title { margin: 0 0 15px; color: #fff8f5; font-family: var(--serif); font-size: clamp(2rem, 5vw, 3.3rem); font-style: italic; font-weight: 400; }
+    .closing-copy { margin: 9px 0; color: rgba(255,248,245,.86); font-size: .8rem; }
+    .compliments { margin-top: 35px; color: #f8d8df; font-family: var(--serif); font-size: 1.4rem; font-style: italic; }
+    .closing .share-button { background: #fff4f1; color: #713146; box-shadow: 0 10px 24px rgba(39,13,22,.24); }
+    .closing .share-button:hover { background: #f5d6dd; color: #582337; }
+    .section-title .telugu, .countdown-title .telugu, .closing-title .telugu, .event-name .telugu { font-style: normal; letter-spacing: 0; }
+    .share-button { margin-top: 23px; }
+    .footer { padding: 18px 20px 34px; background: #5e293d; color: #f1d8dd; text-align: center; font-size: .62rem; letter-spacing: .16em; }
+
+    .reveal { opacity: 0; transform: translateY(24px); transition: opacity 850ms ease, transform 850ms cubic-bezier(.2,.7,.2,1); }
+    .reveal.is-visible { opacity: 1; transform: translateY(0); }
+    .sparkles { position: fixed; z-index: 1; inset: auto 0 0; height: 33vh; overflow: hidden; pointer-events: none; }
+    .sparkle {
+      position: absolute;
+      bottom: -18px;
+      width: 4px;
+      height: 4px;
+      border-radius: 50%;
+      background: rgba(191, 102, 125, .75);
+      box-shadow: 0 0 8px rgba(205, 124, 144, .56);
+      animation: rise var(--duration, 10s) linear infinite;
+      animation-delay: var(--delay, 0s);
+    }
+    @keyframes rise {
+      0% { opacity: 0; transform: translate3d(0,0,0) scale(.5); }
+      15% { opacity: .85; }
+      80% { opacity: .6; }
+      100% { opacity: 0; transform: translate3d(var(--drift, 18px),-38vh,0) scale(1.3); }
+    }
+    .confetti-piece {
+      position: fixed;
+      z-index: 60;
+      top: 43%;
+      left: 50%;
+      width: 8px;
+      height: 12px;
+      pointer-events: none;
+      background: var(--piece-color, #d67589);
+      animation: confetti 1.7s cubic-bezier(.1,.65,.3,1) forwards;
+    }
+    @keyframes confetti {
+      to { opacity: 0; transform: translate(var(--x), var(--y)) rotate(var(--turn)); }
+    }
+
+    @media (max-width: 700px) {
+      .hero { min-height: 760px; min-height: min(840px, 100svh); }
+      .hero::before { inset: 33px 16px; }
+      .hero::after { top: 23px; }
+      .section { padding: 70px 20px; }
+      .verse-section .verse { display: block; text-align: center; }
+      .verse-section .verse > .arabic { margin: 17px 0 8px; text-align: center; }
+      .verse-section .verse > .verse-translation { margin: 14px auto 0; }
+      .family-section .inner { display: block; }
+      .family-section .host-block { padding: 0; border: 0; text-align: center; }
+      .family-section .host-address { margin-inline: auto; }
+      .family-section .invite-copy { margin: 30px auto 0; }
+      .family-section .couple-grid { margin: 38px auto 0; }
+      .family-section .vine { grid-column: auto; }
+      .countdown-section { padding-top: 32px; padding-bottom: 42px; }
+      .couple-grid { gap: 22px; }
+      .person + .person::before { left: -12px; }
+      .event-row { grid-template-columns: 38px minmax(0,1fr) 86px; gap: 10px; padding: 22px 4px; }
+      .event-index { font-size: 1.3rem; }
+      .event-details { grid-column: 2; }
+      .event-location { grid-column: 2; }
+      .event-actions { grid-column: 3; grid-row: 1 / span 2; }
+      .map-link { min-height: 40px; padding: 8px 11px; }
+      .events-intro { margin-bottom: 20px; }
+      .event-name { font-size: .82rem; }
+      .event-timing { gap: 4px; }
+    }
+    @media (max-width: 440px) {
+      body { font-size: 14px; }
+      .top-controls { top: 12px; right: 12px; }
+      .control { min-height: 37px; padding: 7px 10px; font-size: .65rem; }
+      .hero { padding-inline: 16px; }
+      .hero::before { inset: 36px 10px; }
+      .hero::after { top: 26px; }
+      .couple-grid { grid-template-columns: 1fr; gap: 19px; margin-top: 27px; }
+      .person { padding: 10px 8px; }
+      .person + .person::before { top: -9px; right: 25%; bottom: auto; left: 25%; width: auto; height: 1px; }
+      .person-name { font-size: 2.35rem; }
+      .event-row { grid-template-columns: 34px minmax(0,1fr) 82px; gap: 8px; padding-inline: 1px; }
+      .event-location { font-size: .72rem; }
+      .event-date { font-size: .75rem; }
+      .event-time { font-size: .84rem; }
+      .map-link { width: 100%; min-height: 42px; padding: 8px 7px; font-size: .62rem; }
+      .calendar-link { white-space: nowrap; font-size: .55rem; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        scroll-behavior: auto !important;
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: .01ms !important;
+      }
+      .reveal { opacity: 1; transform: none; }
+      .vine path { stroke-dashoffset: 0; }
+      .floating-hearts { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="ambient" aria-hidden="true">
+    <span class="blob blob-one"></span><span class="blob blob-two"></span><span class="blob blob-three"></span>
+    <div class="floating-hearts" id="floatingHearts"></div>
+  </div>
+
+  <div class="cover" id="cover" role="dialog" aria-modal="true" aria-labelledby="cover-title">
+    <div class="cover-content">
+      <p class="cover-kicker en">A celebration of love &amp; faith</p>
+      <p class="cover-kicker te telugu" lang="te" hidden>ప్రేమ, విశ్వాసాల వేడుక</p>
+      <div class="envelope" aria-hidden="true">
+        <div class="envelope-back"></div>
+        <div class="letter">
+          <span id="cover-title">Wedding Invitation</span>
+          <strong>Noor-E-Ain &amp; Mujibur Rahman</strong>
+          <small>13 DECEMBER 2026</small>
+        </div>
+        <div class="envelope-front"></div>
+        <div class="flap"></div>
+        <div class="seal">N&amp;M</div>
+      </div>
+      <button class="open-button" id="openInvitation" type="button">
+        <span class="en">Open invitation</span><span class="te telugu" lang="te" hidden>ఆహ్వాన పత్రిక తెరవండి</span><span aria-hidden="true">↗</span>
+      </button>
+      <p class="cover-note en">A little note, sealed with love</p>
+      <p class="cover-note te telugu" lang="te" hidden>ప్రేమతో అందించే ఆహ్వానం</p>
+    </div>
+  </div>
+
+  <div class="sparkles" id="sparkles" aria-hidden="true"></div>
+  <audio id="backgroundMusic" preload="auto" loop aria-hidden="true">
+    <source src="bgm.mp3" type="audio/mpeg">
+  </audio>
+  <div class="top-controls" aria-label="Invitation controls" hidden>
+    <button class="control" id="languageToggle" type="button" aria-label="Switch to Telugu" aria-pressed="false">తెలుగు</button>
+    <button class="control" id="musicToggle" type="button" aria-label="Turn music on" aria-pressed="false">♪ Off</button>
+  </div>
+  <p class="music-status" id="musicStatus" role="status" aria-live="polite" hidden></p>
+
+  <main aria-hidden="true" inert>
+    <header class="hero">
+      <div class="hero-inner">
+        <p class="arabic bismillah" lang="ar">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
+        <p class="translation en">In the name of Allah, the most beneficent and merciful</p>
+        <p class="translation te telugu" lang="te" hidden>అనంత కరుణామయుడు, అపార దయామయుడైన అల్లాహ్ నామమున</p>
+        <p class="telugu-blessing en">Shaadi Mubarak</p>
+        <p class="telugu-blessing telugu te" lang="te" hidden>షాదీ ముబారక్</p>
+        <div class="moon-wrap" aria-hidden="true">
+          <svg viewBox="0 0 100 100" fill="none">
+            <path d="M66.8 15.8A36.4 36.4 0 1 0 84.2 69 31.7 31.7 0 0 1 66.8 15.8Z" fill="#d88a9a"/>
+            <path d="M74 25.2 76.6 31l6.3.8-4.7 4.3 1.2 6.2-5.4-3.1-5.5 3.1 1.1-6.2-4.6-4.3 6.3-.8Z" fill="#c47b8c" class="moon-star"/>
+            <circle cx="27" cy="27" r="2" fill="#dfa0ad" class="moon-star"/>
+          </svg>
+        </div>
+        <p class="eyebrow en">With the blessings of Allah</p>
+        <p class="eyebrow te telugu" lang="te" hidden>అల్లాహ్ ఆశీస్సులతో</p>
+        <div class="hero-title-wrap">
+          <svg class="name-heart-frame" viewBox="0 0 1000 600" preserveAspectRatio="none" aria-hidden="true">
+            <path pathLength="1000" d="M500 565C320 500 65 290 65 155C65 68 152 22 250 42C353 63 445 112 500 190C555 112 647 63 750 42C848 22 935 68 935 155C935 290 680 500 500 565Z"/>
+          </svg>
+          <span class="name-heart name-heart-one" aria-hidden="true">♡</span>
+          <span class="name-heart name-heart-two" aria-hidden="true">♥</span>
+          <span class="name-heart name-heart-three" aria-hidden="true">♡</span>
+          <h1 class="hero-title">
+            <span class="en"><span class="name-line">Noor-E-Ain</span><span class="amp">weds</span><span class="name-line">Mujibur Rahman</span></span>
+            <span class="te telugu" lang="te" hidden><span class="name-line">నూర్-ఏ-ఐన్</span><span class="amp">వివాహం</span><span class="name-line">ముజీబుర్ రెహమాన్</span></span>
+          </h1>
+        </div>
+        <p class="nikah-date en">Nikah · 13 December 2026</p>
+        <p class="nikah-date te telugu" lang="te" hidden>నికాహ్ · 13 డిసెంబర్ 2026</p>
+        <p class="hero-caption en">Together with our families, we invite you to share our joy.</p>
+        <p class="hero-caption te telugu" lang="te" hidden>మా కుటుంబాలతో కలిసి, మా ఆనందంలో పాలుపంచుకోవాలని ఆహ్వానిస్తున్నాము.</p>
+      </div>
+      <div class="scroll-cue en">Scroll to discover</div>
+      <div class="scroll-cue te telugu" lang="te" hidden>మరిన్ని వివరాలకు స్క్రోల్ చేయండి</div>
+    </header>
+
+    <div class="ribbon" aria-label="Couple and wedding date">
+      <div class="ribbon-track" aria-hidden="true">
+        <div class="ribbon-line">
+          <span class="en">Noor-E-Ain &amp; Mujibur Rahman</span><span class="te telugu" lang="te" hidden>నూర్-ఏ-ఐన్ &amp; ముజీబుర్ రెహమాన్</span><span class="ribbon-dot">✳</span>
+          <span class="en">13 December 2026</span><span class="te telugu" lang="te" hidden>13 డిసెంబర్ 2026</span><span class="ribbon-dot">✳</span>
+          <span class="en">With love &amp; duas</span><span class="te telugu" lang="te" hidden>ప్రేమతో, దువాలతో</span><span class="ribbon-dot">✳</span>
+        </div>
+        <div class="ribbon-line">
+          <span class="en">Noor-E-Ain &amp; Mujibur Rahman</span><span class="te telugu" lang="te" hidden>నూర్-ఏ-ఐన్ &amp; ముజీబుర్ రెహమాన్</span><span class="ribbon-dot">✳</span>
+          <span class="en">13 December 2026</span><span class="te telugu" lang="te" hidden>13 డిసెంబర్ 2026</span><span class="ribbon-dot">✳</span>
+          <span class="en">With love &amp; duas</span><span class="te telugu" lang="te" hidden>ప్రేమతో, దువాలతో</span><span class="ribbon-dot">✳</span>
+        </div>
+      </div>
+    </div>
+
+    <section class="section reveal verse-section" aria-labelledby="verse-one-title">
+      <div class="inner verse">
+        <p class="eyebrow en">A verse for the journey</p>
+        <p class="eyebrow te telugu" lang="te" hidden>వైవాహిక జీవనానికి ఒక ఆయత్</p>
+        <p class="arabic" lang="ar">وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُمْ مِنْ أَنْفُسِكُمْ أَزْوَاجًا لِتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُمْ مَوَدَّةً وَرَحْمَةً</p>
+        <h2 class="verse-reference" id="verse-one-title">Surah Ar-Rum 30:21</h2>
+        <p class="verse-translation en">And among His signs is that He created for you spouses from among yourselves so that you may find tranquillity in them; and He placed between you affection and mercy.</p>
+        <p class="verse-translation te telugu" lang="te" hidden>ఆయన సూచనలలో ఒకటి: మీలో నుండే మీకు జీవిత భాగస్వాములను సృష్టించి, వారి వద్ద మీకు ప్రశాంతత కలిగేలా చేయడం; మీ మధ్య ప్రేమానురాగాలు, కరుణను కలిగించడం.</p>
+      </div>
+      <svg class="vine" viewBox="0 0 300 52" aria-hidden="true"><path d="M8 28c45-1 67-22 103-15 17 3 21 18 2 19-16 0-13-17 1-24 23-11 38 14 57 16 31 4 46-19 78-14 17 3 26 12 43 12M39 26c-5-11-15-13-21-9 4 10 11 13 21 9Zm42-8c-2-10 3-16 11-17 2 8-2 14-11 17Zm122 8c0-10 7-15 15-14 0 8-6 13-15 14Zm51-8c3-10 11-13 18-9-3 8-9 11-18 9Z"/></svg>
+    </section>
+
+    <section class="section countdown-section reveal" aria-labelledby="countdown-title">
+      <div class="inner center">
+        <p class="eyebrow en">The days are drawing near</p>
+        <p class="eyebrow te telugu" lang="te" hidden>శుభదినం సమీపిస్తోంది</p>
+        <h2 class="countdown-title" id="countdown-title"><span class="en">Until we say “Qubool Hai”</span><span class="te telugu" lang="te" hidden>“కుబూల్ హై” అనేదాకా</span></h2>
+        <div class="countdown" role="timer" aria-live="off" aria-label="Countdown to the Nikah">
+          <div class="count-item"><span class="count-number" id="days">000</span><span class="count-label en">Days</span><span class="count-label te telugu" lang="te" hidden>రోజులు</span></div>
+          <div class="count-item"><span class="count-number" id="hours">00</span><span class="count-label en">Hours</span><span class="count-label te telugu" lang="te" hidden>గంటలు</span></div>
+          <div class="count-item"><span class="count-number" id="minutes">00</span><span class="count-label en">Minutes</span><span class="count-label te telugu" lang="te" hidden>నిమిషాలు</span></div>
+          <div class="count-item"><span class="count-number" id="seconds">00</span><span class="count-label en">Seconds</span><span class="count-label te telugu" lang="te" hidden>సెకన్లు</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reveal family-section" aria-labelledby="family-title">
+      <div class="inner">
+        <div class="host-block">
+          <p class="eyebrow en">With the blessings of our families</p>
+          <p class="eyebrow te telugu" lang="te" hidden>మా కుటుంబాల ఆశీస్సులతో</p>
+          <h2 class="host-name" id="family-title"><span class="en">Janab K. Aslam Basha</span><span class="te telugu" lang="te" hidden>జనాబ్ కె. అస్లాం బాషా</span></h2>
+          <p class="host-address en">Manager of Shyam Smriti App-2, D.No. 2-49, Kota Street, Puttaparthi, Sri Sathyasai Dist.</p>
+          <p class="host-address te telugu" lang="te" hidden>శ్యామ్ స్మృతి యాప్-2 మేనేజర్, డి.నెం. 2-49, కోట వీధి, పుట్టపర్తి, శ్రీ సత్యసాయి జిల్లా.</p>
+          <p class="invite-copy en">Cordially invite your presence in joining with us for praying the Almighty Allah to shower his gracious blessings on the marriage occasion of our elder daughter</p>
+          <p class="invite-copy te telugu" lang="te" hidden>మా పెద్ద కుమార్తె వివాహ శుభసందర్భంగా, సర్వశక్తిమంతుడైన అల్లాహ్ తన కృపాపూర్వక ఆశీస్సులు కురిపించాలని ప్రార్థించేందుకు మీ సాన్నిధ్యాన్ని సాదరంగా ఆహ్వానిస్తున్నాము.</p>
+        </div>
+        <div class="couple-grid">
+          <article class="person center">
+            <p class="person-role en">The bride</p><p class="person-role te telugu" lang="te" hidden>వధువు</p>
+            <h3 class="person-name">Noor-E-Ain</h3>
+            <p class="person-details en">Paternal grand D/o. Janab K. Khadarvali<br>Maternal grand D/o. Janab Late S. Musthafa Khan</p>
+            <p class="person-details te telugu" lang="te" hidden>తండ్రి వైపు తాత: జనాబ్ కె. ఖాదర్వలి<br>తల్లి వైపు తాత: దివంగత జనాబ్ ఎస్. ముస్తఫా ఖాన్</p>
+          </article>
+          <article class="person center">
+            <p class="person-role en">The groom</p><p class="person-role te telugu" lang="te" hidden>వరుడు</p>
+            <h3 class="person-name">Mujibur Rahman</h3>
+            <p class="person-details en">B.Com., Gold Appraiser @ SBI Branch, Dharmavaram<br>Younger son of Janab H. Haroon Rasheed<br>D.No. 20-54, Bramhana Street, Dharmavaram, Sri Sathya Sai Dist.</p>
+            <p class="person-details te telugu" lang="te" hidden>బి.కాం., ఎస్‌బీఐ బ్రాంచ్, ధర్మవరం వద్ద గోల్డ్ అప్రైజర్<br>జనాబ్ హెచ్. హారూన్ రషీద్ చిన్న కుమారుడు<br>డి.నెం. 20-54, బ్రాహ్మణ వీధి, ధర్మవరం, శ్రీ సత్యసాయి జిల్లా</p>
+          </article>
+        </div>
+        <svg class="vine" viewBox="0 0 300 52" aria-hidden="true"><path d="M9 29c40 3 57-18 91-16 20 1 24 16 9 20-14 4-17-12-5-21 17-13 39 5 54 12 29 15 44-10 73-12 25-2 39 17 61 12M49 24c-7-8-16-9-22-3 6 8 13 10 22 3Zm42-8c0-9 5-15 13-15 2 8-2 13-13 15Zm120 15c2-9 9-13 17-10-2 8-8 12-17 10Zm53-15c4-8 12-10 18-5-4 7-10 9-18 5Z"/></svg>
+      </div>
+    </section>
+
+    <section class="section reveal verse-section verse-section-alt" aria-labelledby="verse-two-title">
+      <div class="inner verse">
+        <p class="eyebrow en">A prayer for every home</p>
+        <p class="eyebrow te telugu" lang="te" hidden>ప్రతి ఇంటి కోసం ఒక ప్రార్థన</p>
+        <p class="arabic" lang="ar">رَبَّنَا هَبْ لَنَا مِنْ أَزْوَاجِنَا وَذُرِّيَّاتِنَا قُرَّةَ أَعْيُنٍ وَاجْعَلْنَا لِلْمُتَّقِينَ إِمَامًا</p>
+        <h2 class="verse-reference" id="verse-two-title">Surah Al-Furqan 25:74</h2>
+        <p class="verse-translation en">Our Lord, grant us from among our spouses and offspring comfort to our eyes and make us an example for the righteous.</p>
+        <p class="verse-translation te telugu" lang="te" hidden>మా ప్రభూ, మా జీవిత భాగస్వాముల నుండి, మా సంతానం నుండి మా కళ్లకు చల్లదనాన్ని ప్రసాదించు; భయభక్తులు గలవారికి మమ్మల్ని ఆదర్శంగా చేయి.</p>
+      </div>
+    </section>
+
+    <section class="section events reveal" aria-labelledby="events-title">
+      <div class="inner">
+        <div class="center">
+          <p class="eyebrow en">Save the dates</p>
+          <p class="eyebrow te telugu" lang="te" hidden>తేదీలను గుర్తుంచుకోండి</p>
+          <h2 class="section-title" id="events-title"><span class="en">Wedding celebrations</span><span class="te telugu" lang="te" hidden>వివాహ వేడుకలు</span></h2>
+          <p class="events-intro en">We would be delighted to celebrate these special moments with you.</p>
+          <p class="events-intro te telugu" lang="te" hidden>ఈ ప్రత్యేక సందర్భాలను మీతో కలిసి జరుపుకోవడం మాకు ఆనందం.</p>
+        </div>
+        <div class="event-list">
+          <article class="event-row">
+            <span class="event-index" aria-hidden="true">01</span>
+            <div class="event-details">
+              <h3 class="event-name"><span class="en">Shukrana</span><span class="te telugu" lang="te" hidden>షుక్రానా</span></h3>
+              <div class="event-timing"><p class="event-date en">12-12-2026 Saturday</p><p class="event-date te telugu" lang="te" hidden>12-12-2026 శనివారం</p>
+              <p class="event-time en">10:00 PM</p><p class="event-time te telugu" lang="te" hidden>రాత్రి 10:00</p></div>
+            </div>
+            <p class="event-location en">Maahi Srinivasa Gardens Function Hall, Gorantla Road, Jagarajupalli, Puttaparthi</p>
+            <p class="event-location te telugu" lang="te" hidden>మాహి శ్రీనివాస గార్డెన్స్ ఫంక్షన్ హాల్, గోరంట్ల రోడ్, జగరాజుపల్లి, పుట్టపర్తి</p>
+            <div class="event-actions">
+              <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Maahi+Srinivasa+Gardens+Function+Hall%2C+Gorantla+Road%2C+Jagarajupalli%2C+Puttaparthi" target="_blank" rel="noopener noreferrer" aria-label="Open Shukrana venue in Google Maps"><svg class="pin" viewBox="0 0 18 22" aria-hidden="true"><path d="M9 0C4.6 0 1 3.5 1 7.8c0 5.6 8 14.2 8 14.2s8-8.6 8-14.2C17 3.5 13.4 0 9 0Z"/><circle cx="9" cy="8" r="2.5"/></svg><span class="en">Map</span><span class="te telugu" lang="te" hidden>మ్యాప్</span></a>
+              <a class="calendar-link" href="#" data-event="0"><span class="en">Add to calendar</span><span class="te telugu" lang="te" hidden>క్యాలెండర్‌లో చేర్చండి</span></a>
+            </div>
+          </article>
+          <article class="event-row">
+            <span class="event-index" aria-hidden="true">02</span>
+            <div class="event-details">
+              <h3 class="event-name"><span class="en">Nikah</span><span class="te telugu" lang="te" hidden>నికాహ్</span></h3>
+              <div class="event-timing"><p class="event-date en">13-12-2026 Sunday</p><p class="event-date te telugu" lang="te" hidden>13-12-2026 ఆదివారం</p>
+              <p class="event-time en">11:30 AM</p><p class="event-time te telugu" lang="te" hidden>ఉదయం 11:30</p></div>
+            </div>
+            <p class="event-location en">Maahi Srinivasa Gardens Function Hall, Gorantla Road, Jagarajupalli, Puttaparthi</p>
+            <p class="event-location te telugu" lang="te" hidden>మాహి శ్రీనివాస గార్డెన్స్ ఫంక్షన్ హాల్, గోరంట్ల రోడ్, జగరాజుపల్లి, పుట్టపర్తి</p>
+            <div class="event-actions">
+              <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Maahi+Srinivasa+Gardens+Function+Hall%2C+Gorantla+Road%2C+Jagarajupalli%2C+Puttaparthi" target="_blank" rel="noopener noreferrer" aria-label="Open Nikah venue in Google Maps"><svg class="pin" viewBox="0 0 18 22" aria-hidden="true"><path d="M9 0C4.6 0 1 3.5 1 7.8c0 5.6 8 14.2 8 14.2s8-8.6 8-14.2C17 3.5 13.4 0 9 0Z"/><circle cx="9" cy="8" r="2.5"/></svg><span class="en">Map</span><span class="te telugu" lang="te" hidden>మ్యాప్</span></a>
+              <a class="calendar-link" href="#" data-event="1"><span class="en">Add to calendar</span><span class="te telugu" lang="te" hidden>క్యాలెండర్‌లో చేర్చండి</span></a>
+            </div>
+          </article>
+          <article class="event-row">
+            <span class="event-index" aria-hidden="true">03</span>
+            <div class="event-details">
+              <h3 class="event-name"><span class="en">Valima</span><span class="te telugu" lang="te" hidden>వలీమా</span></h3>
+              <div class="event-timing"><p class="event-date en">15-12-2026 Tuesday</p><p class="event-date te telugu" lang="te" hidden>15-12-2026 మంగళవారం</p>
+              <p class="event-time en">1:00 PM</p><p class="event-time te telugu" lang="te" hidden>మధ్యాహ్నం 1:00</p></div>
+            </div>
+            <p class="event-location en">P.J.S. Function Hall, Bathalapalli Road, Dharmavaram</p>
+            <p class="event-location te telugu" lang="te" hidden>పి.జె.ఎస్. ఫంక్షన్ హాల్, బత్తలపల్లి రోడ్, ధర్మవరం</p>
+            <div class="event-actions">
+              <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=P.J.S.+Function+Hall%2C+Bathalapalli+Road%2C+Dharmavaram" target="_blank" rel="noopener noreferrer" aria-label="Open Valima venue in Google Maps"><svg class="pin" viewBox="0 0 18 22" aria-hidden="true"><path d="M9 0C4.6 0 1 3.5 1 7.8c0 5.6 8 14.2 8 14.2s8-8.6 8-14.2C17 3.5 13.4 0 9 0Z"/><circle cx="9" cy="8" r="2.5"/></svg><span class="en">Map</span><span class="te telugu" lang="te" hidden>మ్యాప్</span></a>
+              <a class="calendar-link" href="#" data-event="2"><span class="en">Add to calendar</span><span class="te telugu" lang="te" hidden>క్యాలెండర్‌లో చేర్చండి</span></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <footer class="section closing reveal">
+      <div class="inner">
+        <p class="eyebrow en">With love from our family</p>
+        <p class="eyebrow te telugu" lang="te" hidden>మా కుటుంబం తరఫున ప్రేమతో</p>
+        <h2 class="closing-title"><span class="en">Your presence is our blessing</span><span class="te telugu" lang="te" hidden>మీ రాకే మా ఆశీర్వాదం</span></h2>
+        <p class="closing-copy en">We heartily invite you to our elder sister's marriage: K. Shahid Basha, K. Rukshana</p>
+        <p class="closing-copy te telugu" lang="te" hidden>మా అక్క వివాహానికి హృదయపూర్వక ఆహ్వానం: కె. షాహిద్ బాషా, కె. రుక్షానా</p>
+        <p class="compliments en">With best compliments from: K.K.B. Brothers, Near &amp; Dear</p>
+        <p class="compliments te telugu" lang="te" hidden>శుభాకాంక్షలతో: కె.కె.బి. బ్రదర్స్, ఆత్మీయులు మరియు బంధుమిత్రులు</p>
+        <button class="pill-button share-button" id="shareButton" type="button">
+          <span class="en">Share this invitation</span><span class="te telugu" lang="te" hidden>ఈ ఆహ్వానాన్ని పంచుకోండి</span><span aria-hidden="true">↗</span>
+        </button>
+      </div>
+    </footer>
+    <div class="footer"><span class="en">MADE WITH LOVE &amp; DUAS · 2026</span><span class="te telugu" lang="te" hidden>ప్రేమతో, దువాలతో · 2026</span></div>
+  </main>
+
+  <script>
+    (() => {
+      "use strict";
+
+      const cover = document.getElementById("cover");
+      const openButton = document.getElementById("openInvitation");
+      const languageToggle = document.getElementById("languageToggle");
+      const musicToggle = document.getElementById("musicToggle");
+      const backgroundMusic = document.getElementById("backgroundMusic");
+      const musicStatus = document.getElementById("musicStatus");
+      const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+      let language = "en";
+      let musicOn = false;
+      let musicRequest = 0;
+      backgroundMusic.volume = 1;
+
+      const events = [
+        {
+          title: "Shukrana",
+          summary: "Shukrana — 12 December 2026",
+          start: "20261212T220000",
+          end: "20261212T230000",
+          location: "Maahi Srinivasa Gardens Function Hall, Gorantla Road, Jagarajupalli, Puttaparthi"
+        },
+        {
+          title: "Nikah",
+          summary: "Nikah — Noor-E-Ain & Mujibur Rahman",
+          start: "20261213T113000",
+          end: "20261213T130000",
+          location: "Maahi Srinivasa Gardens Function Hall, Gorantla Road, Jagarajupalli, Puttaparthi"
+        },
+        {
+          title: "Valima",
+          summary: "Valima — 15 December 2026",
+          start: "20261215T130000",
+          end: "20261215T150000",
+          location: "P.J.S. Function Hall, Bathalapalli Road, Dharmavaram"
+        }
+      ];
+
+      function setLanguage(nextLanguage) {
+        language = nextLanguage;
+        document.documentElement.lang = language;
+        document.querySelectorAll(".en").forEach((item) => { item.hidden = language !== "en"; });
+        document.querySelectorAll(".te").forEach((item) => { item.hidden = language !== "te"; });
+        languageToggle.textContent = language === "en" ? "తెలుగు" : "English";
+        languageToggle.setAttribute("aria-label", language === "en" ? "Switch to Telugu" : "Switch to English");
+        languageToggle.setAttribute("aria-pressed", String(language === "te"));
+      }
+
+      languageToggle.addEventListener("click", () => setLanguage(language === "en" ? "te" : "en"));
+
+      function startMusic() {
+        const request = ++musicRequest;
+        musicStatus.textContent = "";
+        musicStatus.hidden = true;
+        musicToggle.removeAttribute("title");
+        backgroundMusic.muted = false;
+        backgroundMusic.volume = 1;
+        const playback = backgroundMusic.play();
+        musicOn = true;
+        musicToggle.textContent = "♪ On";
+        musicToggle.setAttribute("aria-label", "Turn music off");
+        musicToggle.setAttribute("aria-pressed", "true");
+        if (playback && typeof playback.catch === "function") {
+          playback.catch((error) => {
+            if (request !== musicRequest) return;
+            musicOn = false;
+            musicToggle.textContent = "♪ Off";
+            musicToggle.setAttribute("aria-pressed", "false");
+            const reason = error.name === "NotAllowedError"
+              ? "Playback was blocked. Click ♪ Off to try again."
+              : `Playback failed (${error.name}). Check that bgm.mp3 is beside index.html.`;
+            musicToggle.setAttribute("aria-label", reason);
+            musicToggle.title = reason;
+            musicStatus.textContent = reason;
+            musicStatus.hidden = false;
+            console.error("Could not play bgm.mp3", error);
+          });
+        }
+      }
+
+      function stopMusic() {
+        musicRequest += 1;
+        musicOn = false;
+        backgroundMusic.pause();
+        musicToggle.textContent = "♪ Off";
+        musicToggle.setAttribute("aria-label", "Turn music on");
+        musicToggle.setAttribute("aria-pressed", "false");
+        musicStatus.textContent = "";
+        musicStatus.hidden = true;
+      }
+
+      musicToggle.addEventListener("click", () => {
+        if (musicOn) stopMusic();
+        else startMusic();
+      });
+
+      function burstConfetti() {
+        const colors = ["#d67589", "#efbdc8", "#fff", "#b8647a", "#e7a9b6"];
+        for (let index = 0; index < 38; index += 1) {
+          const piece = document.createElement("span");
+          const angle = Math.random() * Math.PI * 2;
+          const distance = 90 + Math.random() * 210;
+          piece.className = "confetti-piece";
+          piece.style.setProperty("--piece-color", colors[index % colors.length]);
+          piece.style.setProperty("--x", `${Math.cos(angle) * distance}px`);
+          piece.style.setProperty("--y", `${Math.sin(angle) * distance + 130}px`);
+          piece.style.setProperty("--turn", `${Math.random() * 760 - 380}deg`);
+          document.body.appendChild(piece);
+          window.setTimeout(() => piece.remove(), 1900);
+        }
+      }
+
+      openButton.addEventListener("click", () => {
+        if (openButton.disabled) return;
+        openButton.disabled = true;
+        cover.classList.add("is-opening");
+        startMusic();
+        window.setTimeout(() => {
+          cover.classList.add("is-gone");
+            document.querySelector("main").removeAttribute("inert");
+            document.querySelector("main").setAttribute("aria-hidden", "false");
+            document.querySelector(".top-controls").hidden = false;
+          openButton.disabled = false;
+          burstConfetti();
+          document.getElementById("languageToggle").focus();
+        }, reducedMotion.matches ? 30 : 2250);
+      });
+
+      function updateCountdown() {
+        const target = Date.UTC(2026, 11, 13, 6, 0, 0);
+        const remaining = Math.max(0, target - Date.now());
+        const values = {
+          days: Math.floor(remaining / 86400000),
+          hours: Math.floor((remaining / 3600000) % 24),
+          minutes: Math.floor((remaining / 60000) % 60),
+          seconds: Math.floor((remaining / 1000) % 60)
+        };
+        Object.entries(values).forEach(([unit, value]) => {
+          document.getElementById(unit).textContent = String(value).padStart(unit === "days" ? 3 : 2, "0");
+        });
+      }
+      updateCountdown();
+      window.setInterval(updateCountdown, 1000);
+
+      function icsEscape(value) {
+        return value.replace(/\\/g, "\\\\").replace(/;/g, "\\;").replace(/,/g, "\\,").replace(/\n/g, "\\n");
+      }
+      document.querySelectorAll(".calendar-link").forEach((link) => {
+        link.addEventListener("click", (event) => {
+          event.preventDefault();
+          const item = events[Number(link.dataset.event)];
+          if (!item) return;
+          const lines = [
+            "BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Wedding Invitation//Noor-E-Ain and Mujibur Rahman//EN",
+            "CALSCALE:GREGORIAN", "METHOD:PUBLISH", "BEGIN:VEVENT",
+            `UID:${item.start}-noor-mujibur@example.invalid`,
+            `DTSTAMP:${new Date().toISOString().replace(/[-:]/g, "").replace(/\.\d{3}/, "")}`,
+            `DTSTART;TZID=Asia/Kolkata:${item.start}`, `DTEND;TZID=Asia/Kolkata:${item.end}`,
+            `SUMMARY:${icsEscape(item.summary)}`, `LOCATION:${icsEscape(item.location)}`,
+            "END:VEVENT", "END:VCALENDAR"
+          ];
+          const blob = new Blob([lines.join("\r\n")], { type: "text/calendar;charset=utf-8" });
+          const url = URL.createObjectURL(blob);
+          const download = document.createElement("a");
+          download.href = url;
+          download.download = `${item.title.toLowerCase()}-noor-e-ain-mujibur-rahman.ics`;
+          document.body.appendChild(download);
+          download.click();
+          download.remove();
+          window.setTimeout(() => URL.revokeObjectURL(url), 1000);
+        });
+      });
+
+      const shareButton = document.getElementById("shareButton");
+      shareButton.addEventListener("click", async () => {
+        const shareData = {
+          title: "Noor-E-Ain & Mujibur Rahman — Wedding Invitation",
+          text: "Join us to celebrate the wedding of Noor-E-Ain and Mujibur Rahman on 13 December 2026.",
+          url: window.location.href
+        };
+        if (navigator.share) {
+          try {
+            await navigator.share(shareData);
+          } catch (error) {
+            if (error.name !== "AbortError") {
+              window.open(`https://wa.me/?text=${encodeURIComponent(`${shareData.text} ${shareData.url}`)}`, "_blank", "noopener,noreferrer");
+            }
+          }
+        } else {
+          window.open(`https://wa.me/?text=${encodeURIComponent(`${shareData.text} ${shareData.url}`)}`, "_blank", "noopener,noreferrer");
+        }
+      });
+
+      if ("IntersectionObserver" in window) {
+        const observer = new IntersectionObserver((entries, currentObserver) => {
+          entries.forEach((entry) => {
+            if (!entry.isIntersecting) return;
+            const element = entry.target;
+            element.classList.add(element.classList.contains("vine") ? "is-drawn" : "is-visible");
+            currentObserver.unobserve(entry.target);
+          });
+        }, { threshold: 0.15 });
+        document.querySelectorAll(".reveal, .vine, .event-row").forEach((element) => observer.observe(element));
+      } else {
+        document.querySelectorAll(".reveal").forEach((element) => element.classList.add("is-visible"));
+        document.querySelectorAll(".vine").forEach((element) => element.classList.add("is-drawn"));
+        document.querySelectorAll(".event-row").forEach((element) => element.classList.add("is-visible"));
+      }
+
+      const sparkleHost = document.getElementById("sparkles");
+      for (let index = 0; index < 24; index += 1) {
+        const sparkle = document.createElement("span");
+        sparkle.className = "sparkle";
+        sparkle.style.left = `${Math.random() * 100}%`;
+        sparkle.style.setProperty("--duration", `${8 + Math.random() * 9}s`);
+        sparkle.style.setProperty("--delay", `${-Math.random() * 16}s`);
+        sparkle.style.setProperty("--drift", `${Math.random() * 50 - 25}px`);
+        sparkleHost.appendChild(sparkle);
+      }
+
+      const heartsHost = document.getElementById("floatingHearts");
+      const heartColors = ["#a84b65", "#c2657c", "#d88b9b", "#9a5368"];
+      for (let index = 0; index < 18; index += 1) {
+        const heart = document.createElement("span");
+        const duration = 17 + Math.random() * 15;
+        heart.className = "background-heart";
+        heart.textContent = index % 3 === 0 ? "♥" : "♡";
+        heart.style.left = `${Math.random() * 100}%`;
+        heart.style.setProperty("--heart-color", heartColors[index % heartColors.length]);
+        heart.style.setProperty("--heart-size", `${14 + Math.random() * 25}px`);
+        heart.style.setProperty("--heart-duration", `${duration}s`);
+        heart.style.setProperty("--heart-delay", `${-Math.random() * duration}s`);
+        heart.style.setProperty("--heart-drift", `${Math.random() * 130 - 65}px`);
+        heart.style.setProperty("--heart-opacity", `${0.2 + Math.random() * 0.18}`);
+        heartsHost.appendChild(heart);
+      }
+
+      if (window.matchMedia("(pointer: fine)").matches) {
+        document.addEventListener("pointermove", (event) => {
+          document.body.style.setProperty("--glow-x", `${event.clientX}px`);
+          document.body.style.setProperty("--glow-y", `${event.clientY}px`);
+        }, { passive: true });
+      }
+
+      if (reducedMotion.matches) {
+        document.querySelectorAll(".reveal").forEach((element) => element.classList.add("is-visible"));
+        document.querySelectorAll(".vine").forEach((element) => element.classList.add("is-drawn"));
+        document.querySelectorAll(".event-row").forEach((element) => element.classList.add("is-visible"));
+      }
+    })();
+  </script>
+</body>
+</html>
