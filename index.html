@@ -8,7 +8,7 @@
   <title>Noor-E-Ain &amp; Mujibur Rahman — Wedding Invitation</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700&family=Noto+Sans+Telugu:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;1,400;1,500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700&family=Noto+Sans+Telugu:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;1,400;1,500&display=swap" rel="stylesheet">
   <style>
     :root {
       color-scheme: light;
@@ -25,7 +25,7 @@
     }
 
     * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
+    html { overflow-x: hidden; scroll-behavior: smooth; }
     body {
       margin: 0;
       overflow-x: hidden;
@@ -327,25 +327,25 @@
       position: relative;
       z-index: 1;
       margin: 0;
-      background: linear-gradient(110deg, #844153 15%, #dc8798 42%, #9a4a60 63%, #e29aaa 81%, #844153);
+      background: linear-gradient(110deg, #713247 15%, #b85b75 42%, #783249 63%, #b25d72 81%, #713247);
       background-size: 220% auto;
       background-clip: text;
       color: transparent;
-      font-family: var(--serif);
+      font-family: "Cormorant Garamond", "Instrument Serif", var(--serif);
       font-size: clamp(2.6rem, 8vw, 4.8rem);
-      font-weight: 400;
-      letter-spacing: -.025em;
-      line-height: .96;
+      font-weight: 600;
+      letter-spacing: -.015em;
+      line-height: 1.18;
       animation: shimmer 9s linear infinite;
     }
-    .hero-title .name-line { display: block; }
+    .hero-title .name-line { display: block; font-style: italic; font-weight: 500; line-height: 1.18; }
     .cover.is-gone ~ main .hero-title .name-line { animation: name-enter 1s cubic-bezier(.2,.8,.2,1) both; }
     .cover.is-gone ~ main .hero-title .name-line:last-child { animation-delay: .24s; }
     @keyframes name-enter {
       from { opacity: 0; transform: translateY(24px); filter: blur(5px); }
       to { opacity: 1; transform: translateY(0); filter: blur(0); }
     }
-    .hero-title .amp { display: block; margin: 8px 0; font-size: .48em; font-style: italic; line-height: 1; }
+    .hero-title .amp { display: block; margin: 8px 0; font-family: "Instrument Serif", serif; font-size: .48em; font-style: italic; line-height: 1.05; }
     .cover.is-gone ~ main .hero-title .amp { animation: amp-enter .8s ease-out .16s both; }
     @keyframes amp-enter {
       from { opacity: 0; transform: translateY(10px); }
@@ -605,6 +605,12 @@
       .hero { padding-inline: 16px; }
       .hero::before { inset: 36px 10px; }
       .hero::after { top: 26px; }
+      .hero .eyebrow { margin-bottom: 38px; }
+      .hero-title-wrap { padding: 78px 0; }
+      .name-heart-frame { top: -20px; left: -4%; width: 108%; height: calc(100% + 40px); }
+      .hero-title { font-size: clamp(2.25rem, 9vw, 2.7rem); letter-spacing: -.02em; line-height: 1.18; }
+      .hero-title .te { font-size: .84em; }
+      .name-heart-two { top: 48%; right: 4%; }
       .couple-grid { grid-template-columns: 1fr; gap: 19px; margin-top: 27px; }
       .person { padding: 10px 8px; }
       .person + .person::before { top: -9px; right: 25%; bottom: auto; left: 25%; width: auto; height: 1px; }
@@ -1112,6 +1118,17 @@
         document.querySelectorAll(".event-row").forEach((element) => element.classList.add("is-visible"));
       }
     })();
+  </script>
+  <script>
+    if (window.location.protocol === "https:" && window.location.hostname !== "localhost") {
+      window.si = window.si || function () {
+        (window.siq = window.siq || []).push(arguments);
+      };
+      const speedInsightsScript = document.createElement("script");
+      speedInsightsScript.defer = true;
+      speedInsightsScript.src = "/_vercel/speed-insights/script.js";
+      document.head.appendChild(speedInsightsScript);
+    }
   </script>
 </body>
 </html>
